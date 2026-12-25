@@ -271,7 +271,7 @@ a.secondary {
 
 
 /* Works: すべてのカルーセル画像を同じ 16:9 で表示する（差し替え時は
-   public/upload/*-screenshot.svg を置き換えるだけでよい） */
+   public/upload/*-screenshot.jpg を置き換えるだけでよい） */
 .content :global(.carousel) {
   width: 100%;
 }

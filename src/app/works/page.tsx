@@ -28,7 +28,7 @@ export default function Works() {
               />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/itempedia-screenshot-3.svg" alt="Itempedia 設定画面" />
+              <img className="d-block w-100" src="/upload/itempedia-screenshot-3.jpg" alt="Itempedia 設定画面" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -40,7 +40,7 @@ export default function Works() {
           <h2>Wash Developer Toolkit</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/wash-screenshot.svg" alt="Wash ターミナルの画面" />
+              <img className="d-block w-100" src="/upload/wash-screenshot.jpg" alt="Wash ターミナルの画面" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -55,7 +55,7 @@ export default function Works() {
           <h2>RepoOps for GitHub</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/repoops-screenshot.svg" alt="RepoOps for GitHub" />
+              <img className="d-block w-100" src="/upload/repoops-screenshot.jpg" alt="RepoOps for GitHub" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -67,7 +67,7 @@ export default function Works() {
           <h2>RasterRelay</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/raster-relay-screenshot.svg" alt="RasterRelay" />
+              <img className="d-block w-100" src="/upload/raster-relay-screenshot.jpg" alt="RasterRelay" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -79,7 +79,7 @@ export default function Works() {
           <h2>Video Optimizer</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/video-optimizer-screenshot.svg" alt="Video Optimizer" />
+              <img className="d-block w-100" src="/upload/video-optimizer-screenshot.jpg" alt="Video Optimizer" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -90,7 +90,7 @@ export default function Works() {
           <h2>Video Compressor</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/video-compressor-screenshot.svg" alt="Video Compressor" />
+              <img className="d-block w-100" src="/upload/video-compressor-screenshot.jpg" alt="Video Compressor" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -101,13 +101,13 @@ export default function Works() {
           <h2>Night Hotel</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/night-hotel-screenshot.svg" alt="Night Hotel のロビー" />
+              <img className="d-block w-100" src="/upload/night-hotel-screenshot.jpg" alt="Night Hotel のロビー" />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/night-hotel-screenshot-2.svg" alt="Night Hotel 001室" />
+              <img className="d-block w-100" src="/upload/night-hotel-screenshot-2.jpg" alt="Night Hotel 001室" />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/night-hotel-screenshot-3.svg" alt="Which Shoji" />
+              <img className="d-block w-100" src="/upload/night-hotel-screenshot-3.jpg" alt="Which Shoji" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -118,13 +118,13 @@ export default function Works() {
           <h2>Metaroom</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/metaroom-screenshot.svg" alt="Metaroom lobby" />
+              <img className="d-block w-100" src="/upload/metaroom-screenshot.jpg" alt="Metaroom lobby" />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/metaroom-screenshot-2.svg" alt="Metaroom 庭園" />
+              <img className="d-block w-100" src="/upload/metaroom-screenshot-2.jpg" alt="Metaroom 庭園" />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/metaroom-screenshot-3.svg" alt="Metaroom ロビー" />
+              <img className="d-block w-100" src="/upload/metaroom-screenshot-3.jpg" alt="Metaroom ロビー" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -136,13 +136,13 @@ export default function Works() {
           <h2>このKmmz1127のウェブサイト</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/kmmz-site-screenshot.svg" alt="Kmmz1127 ウェブサイトのトップページ" />
+              <img className="d-block w-100" src="/upload/kmmz-site-screenshot.jpg" alt="Kmmz1127 ウェブサイトのトップページ" />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/kmmz-site-screenshot-2.svg" alt="Works" />
+              <img className="d-block w-100" src="/upload/kmmz-site-screenshot-2.jpg" alt="Works" />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/kmmz-site-screenshot-3.svg" alt="ブログ" />
+              <img className="d-block w-100" src="/upload/kmmz-site-screenshot-3.jpg" alt="ブログ" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -154,13 +154,13 @@ export default function Works() {
           <h2>PHPMLearning (AI駆動開発)</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/phpmlearning-screenshot.svg" alt="PHPMLearning の train.php" />
+              <img className="d-block w-100" src="/upload/phpmlearning-screenshot.jpg" alt="PHPMLearning の train.php" />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/phpmlearning-screenshot-2.svg" alt="PHPMLearning" />
+              <img className="d-block w-100" src="/upload/phpmlearning-screenshot-2.jpg" alt="PHPMLearning" />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/phpmlearning-screenshot-3.svg" alt="PHPMLearning" />
+              <img className="d-block w-100" src="/upload/phpmlearning-screenshot-3.jpg" alt="PHPMLearning" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -174,13 +174,13 @@ export default function Works() {
           <h2>Pyssembler</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/pyssembler-screenshot.svg" alt="Pyssembler の実行画面" />
+              <img className="d-block w-100" src="/upload/pyssembler-screenshot.jpg" alt="Pyssembler の実行画面" />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/pyssembler-screenshot-2.svg" alt="Pyssembler" />
+              <img className="d-block w-100" src="/upload/pyssembler-screenshot-2.jpg" alt="Pyssembler" />
             </Carousel.Item>
             <Carousel.Item>
-              <img className="d-block w-100" src="/upload/pyssembler-screenshot-3.svg" alt="Pyssembler" />
+              <img className="d-block w-100" src="/upload/pyssembler-screenshot-3.jpg" alt="Pyssembler" />
             </Carousel.Item>
           </Carousel>
           <p>
