@@ -120,7 +120,8 @@ export default function Works() {
           <p>
             東京・恵比寿にて1dayインターンの中でBolt AIを用いてAI駆動開発を体験したときに開発したものです。<br /><br />
             ユーザが持ち物の写真をアップロードし、AIがその写真を分析するか手動で情報を入力して、ノードとして管理することができます。<br />
-            ノードとして管理しているので親子関係を設定して、持ち物同士の関連性を表現することができます。<br />
+            ノードとして管理しているので親子関係を設定して、持ち物同士の関連性を表現することができます。<br /><br />
+            Website: <Link href="https://itempedia.kmmz.jp/" target="_blank" rel="noopener noreferrer" title="持ち物図鑑（Itempedia）">https://itempedia.kmmz.jp/</Link><br />
           </p>
 
           <h2>花粉症・限界突破エクスキューズジェネレーター</h2>
@@ -307,6 +308,81 @@ export default function Works() {
           <p>
             Next.js + Vite + TypeScript + Bootstrap + Bunを用いて実装しています。<br />
             GitHub Pages上でホスティングしてます。
+          </p>
+
+
+          <h2>Metaroom</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img className="d-block w-100" src="https://raw.githubusercontent.com/kmmz532/metaroom/main/sample/rooms/lobby/assets/portal-view.webp" alt="Metaroom lobby" />
+            </Carousel.Item>
+          </Carousel>
+          <p>
+            ブラウザー上で動作する3Dワールド構築ライブラリです。RoomやObjectを組み合わせて仮想空間を構築でき、プレイヤー・アバター・プラグイン・ワールド間ポータルなどを備えています。P2Pによるマルチプレイにも対応しています。<br /><br />
+            Website: <Link href="https://kmmz.jp/metaroom/" target="_blank" rel="noopener noreferrer" title="Metaroom">https://kmmz.jp/metaroom/</Link><br />
+            GitHub: <Link href="https://github.com/kmmz532/metaroom" target="_blank" rel="noopener noreferrer" title="Metaroom">https://github.com/kmmz532/metaroom</Link>
+          </p>
+
+          <h2>Night Hotel</h2>
+          <p>
+            Metaroomをエンジンとして利用した、独立した3Dワールドプロジェクトです。Night HotelとWhich Shojiの世界を楽しめます。AIプレイヤーや独自のRoom・Pluginも開発しています。<br /><br />
+            GitHub: <Link href="https://github.com/kmmz532/nighthotel" target="_blank" rel="noopener noreferrer" title="Night Hotel">https://github.com/kmmz532/nighthotel</Link>
+          </p>
+
+          <h2>Video Compressor</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img className="d-block w-100" src="https://raw.githubusercontent.com/kmmz532/video-compressor/main/assets/ogp.png" alt="Video Compressor" />
+            </Carousel.Item>
+          </Carousel>
+          <p>
+            ブラウザー内で動画を圧縮・切り取り・形式変換できるツールです。動画データを外部サーバーへ送信せず、WebCodecsやWeb Workerなどを活用して端末内で処理します。<br /><br />
+            GitHub: <Link href="https://github.com/kmmz532/video-compressor" target="_blank" rel="noopener noreferrer" title="Video Compressor">https://github.com/kmmz532/video-compressor</Link>
+          </p>
+
+          <h2>Video Optimizer</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img className="d-block w-100" src="https://raw.githubusercontent.com/kmmz532/video-optimizer/main/assets/ogp.png" alt="Video Optimizer" />
+            </Carousel.Item>
+          </Carousel>
+          <p>
+            動画の圧縮・切り取り・形式変換に加え、Real-ESRGANによるAI画質補正（試験的機能）も備えたブラウザー完結型ツールです。<br /><br />
+            GitHub: <Link href="https://github.com/kmmz532/video-optimizer" target="_blank" rel="noopener noreferrer" title="Video Optimizer">https://github.com/kmmz532/video-optimizer</Link>
+          </p>
+
+          <h2>RasterRelay</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img className="d-block w-100" src="https://raw.githubusercontent.com/kmmz532/raster-relay/main/assets/ogp.png" alt="RasterRelay" />
+            </Carousel.Item>
+          </Carousel>
+          <p>
+            画像をブラウザー内で一括リサイズ・圧縮・形式変換できるツールです。GIFの作成・分解や、形式ごとの変換ページも提供しています。<br /><br />
+            Website: <Link href="https://kmmz.jp/raster-relay/" target="_blank" rel="noopener noreferrer" title="RasterRelay">https://kmmz.jp/raster-relay/</Link><br />
+            GitHub: <Link href="https://github.com/kmmz532/raster-relay" target="_blank" rel="noopener noreferrer" title="RasterRelay">https://github.com/kmmz532/raster-relay</Link>
+          </p>
+
+          <h2>RepoOps for GitHub</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img className="d-block w-100" src="https://raw.githubusercontent.com/kmmz532/repoops4gh/main/assets/ogp.png" alt="RepoOps for GitHub" />
+            </Carousel.Item>
+          </Carousel>
+          <p>
+            GitHubリポジトリをブラウザーから管理するWebツールです。リポジトリの一覧・検索・統計、個別・一括編集、ブランチ整理、Forkや独立コピー、設定バックアップなどに対応しています。<br /><br />
+            Website: <Link href="https://kmmz.jp/repo-desk/" target="_blank" rel="noopener noreferrer" title="RepoOps for GitHub">https://kmmz.jp/repo-desk/</Link><br />
+            GitHub: <Link href="https://github.com/kmmz532/repoops4gh" target="_blank" rel="noopener noreferrer" title="RepoOps for GitHub">https://github.com/kmmz532/repoops4gh</Link>
+          </p>
+
+          <h2>Wash Developer Toolkit</h2>
+          <p>
+            VS Code for the Web上で使えるUNIX風シェル「Wash」を中心とした開発ツール群です。ブラウザー内のワークスペースでコマンドを実行でき、Wash GitによるGit操作や、Like-CによるC/C++プログラムのコンパイル・実行にも対応します。関連拡張機能をまとめて導入できるDeveloper Toolkitも提供しています。<br /><br />
+            Wash: <Link href="https://github.com/kmmz532/wash" target="_blank" rel="noopener noreferrer" title="Wash">GitHub</Link><br />
+            Wash for VS Code: <Link href="https://github.com/kmmz532/vscode-wash" target="_blank" rel="noopener noreferrer" title="Wash for VS Code">GitHub</Link><br />
+            Wash Git: <Link href="https://github.com/kmmz532/wash-git" target="_blank" rel="noopener noreferrer" title="Wash Git">GitHub</Link><br />
+            Like-C: <Link href="https://github.com/kmmz532/vscode-like-c" target="_blank" rel="noopener noreferrer" title="Like-C">GitHub</Link><br />
+            Developer Toolkit: <Link href="https://github.com/kmmz532/vscode-wash-pack" target="_blank" rel="noopener noreferrer" title="Wash Developer Toolkit">GitHub</Link>
           </p>
 
         </div>
