@@ -100,7 +100,7 @@ export default function Works() {
             Website: <Link href="https://totp.kmmz.jp/" target="_blank" rel="noopener noreferrer" title="Web Authenticator">https://totp.kmmz.jp/</Link>
           </p>
           
-          <h2>持ち物図鑑</h2>
+          <h2>持ち物図鑑（Itempedia）</h2>
           <Carousel className="w-100">
             <Carousel.Item>
               <img
@@ -118,9 +118,8 @@ export default function Works() {
             </Carousel.Item>
           </Carousel>
           <p>
-            東京・恵比寿にて1dayインターンの中でBolt AIを用いてAI駆動開発を体験したときに開発したものです。<br /><br />
-            ユーザが持ち物の写真をアップロードし、AIがその写真を分析するか手動で情報を入力して、ノードとして管理することができます。<br />
-            ノードとして管理しているので親子関係を設定して、持ち物同士の関連性を表現することができます。<br /><br />
+            持ち物を写真と一緒に記録・整理できるWebアプリです。もともとは1dayインターンでBolt AIを使って開発し、現在はVercel＋Supabaseで運用しています。<br /><br />
+            写真をアップロードするとAIが名前・カテゴリ・説明を推定し、親子関係（デスクの中のパソコンなど）で持ち物同士の関連性を表現できます。共有・履歴・検索に加え、ログイン不要のゲスト利用（端末内保存・ローカルAI推定）やPWAのオフライン起動にも対応しています。<br /><br />
             Website: <Link href="https://itempedia.kmmz.jp/" target="_blank" rel="noopener noreferrer" title="持ち物図鑑（Itempedia）">https://itempedia.kmmz.jp/</Link><br />
           </p>
 
