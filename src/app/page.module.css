@@ -269,3 +269,19 @@ a.secondary {
   }
 } */
 
+
+/* Works: すべてのカルーセル画像を同じ 16:9 で表示する（差し替え時は
+   public/upload/*-screenshot.svg を置き換えるだけでよい） */
+.content :global(.carousel) {
+  width: 100%;
+}
+
+.content :global(.carousel-item) img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 8px;
+  background-color: var(--background);
+}

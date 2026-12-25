@@ -287,6 +287,11 @@ export default function Works() {
           </p>
 
           <h2>Pyssembler</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/pyssembler-screenshot.svg" alt="Pyssembler の実行画面" />
+            </Carousel.Item>
+          </Carousel>
           <p>
             当時、1回生の頃、コンピュータの仕組みという講義でアセンブラ言語に少しだけ触れたんですよね。
             それがとにかく、面白くて普段使っている高級言語とは違って実際の処理の動きを直接書いているようで面白みを感じました。とはいえ機械語までは触れてませんが。<br />
@@ -296,6 +301,11 @@ export default function Works() {
           </p>
 
           <h2>PHPMLearning (AI駆動開発)</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/phpmlearning-screenshot.svg" alt="PHPMLearning の train.php" />
+            </Carousel.Item>
+          </Carousel>
           <p>
             PHP上で機械学習っぽいことをしてみたかったのでニューラルネットワーク風のものを作ってみました。<br />
             LLMを使いながらニューラルネットワークをPHPで作ってみました。これってつまり、ニューラルネットワークが活用されたAIがニューラルネットワークを間接的に実装したってことですよね（笑）<br />
@@ -305,6 +315,11 @@ export default function Works() {
           </p>
 
           <h2>このKmmz1127のウェブサイト</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/kmmz-site-screenshot.svg" alt="Kmmz1127 ウェブサイトのトップページ" />
+            </Carousel.Item>
+          </Carousel>
           <p>
             Next.js + Vite + TypeScript + Bootstrap + Bunを用いて実装しています。<br />
             GitHub Pages上でホスティングしてます。
@@ -314,7 +329,7 @@ export default function Works() {
           <h2>Metaroom</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="https://raw.githubusercontent.com/kmmz532/metaroom/main/sample/rooms/lobby/assets/portal-view.webp" alt="Metaroom lobby" />
+              <img className="d-block w-100" src="/upload/metaroom-screenshot.svg" alt="Metaroom lobby" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -324,6 +339,11 @@ export default function Works() {
           </p>
 
           <h2>Night Hotel</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/night-hotel-screenshot.svg" alt="Night Hotel のロビー" />
+            </Carousel.Item>
+          </Carousel>
           <p>
             Metaroomをエンジンとして利用した、独立した3Dワールドプロジェクトです。Night HotelとWhich Shojiの世界を楽しめます。AIプレイヤーや独自のRoom・Pluginも開発しています。<br /><br />
             GitHub: <Link href="https://github.com/kmmz532/nighthotel" target="_blank" rel="noopener noreferrer" title="Night Hotel">https://github.com/kmmz532/nighthotel</Link>
@@ -332,7 +352,7 @@ export default function Works() {
           <h2>Video Compressor</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="https://raw.githubusercontent.com/kmmz532/video-compressor/main/assets/ogp.png" alt="Video Compressor" />
+              <img className="d-block w-100" src="/upload/video-compressor-screenshot.svg" alt="Video Compressor" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -343,7 +363,7 @@ export default function Works() {
           <h2>Video Optimizer</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="https://raw.githubusercontent.com/kmmz532/video-optimizer/main/assets/ogp.png" alt="Video Optimizer" />
+              <img className="d-block w-100" src="/upload/video-optimizer-screenshot.svg" alt="Video Optimizer" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -354,7 +374,7 @@ export default function Works() {
           <h2>RasterRelay</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="https://raw.githubusercontent.com/kmmz532/raster-relay/main/assets/ogp.png" alt="RasterRelay" />
+              <img className="d-block w-100" src="/upload/raster-relay-screenshot.svg" alt="RasterRelay" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -366,16 +386,21 @@ export default function Works() {
           <h2>RepoOps for GitHub</h2>
           <Carousel className="w-100">
             <Carousel.Item>
-              <img className="d-block w-100" src="https://raw.githubusercontent.com/kmmz532/repoops4gh/main/assets/ogp.png" alt="RepoOps for GitHub" />
+              <img className="d-block w-100" src="/upload/repoops-screenshot.svg" alt="RepoOps for GitHub" />
             </Carousel.Item>
           </Carousel>
           <p>
             GitHubリポジトリをブラウザーから管理するWebツールです。リポジトリの一覧・検索・統計、個別・一括編集、ブランチ整理、Forkや独立コピー、設定バックアップなどに対応しています。<br /><br />
-            Website: <Link href="https://kmmz.jp/repo-desk/" target="_blank" rel="noopener noreferrer" title="RepoOps for GitHub">https://kmmz.jp/repo-desk/</Link><br />
+            Website: <Link href="https://kmmz.jp/repoops4gh/" target="_blank" rel="noopener noreferrer" title="RepoOps for GitHub">https://kmmz.jp/repoops4gh/</Link><br />
             GitHub: <Link href="https://github.com/kmmz532/repoops4gh" target="_blank" rel="noopener noreferrer" title="RepoOps for GitHub">https://github.com/kmmz532/repoops4gh</Link>
           </p>
 
           <h2>Wash Developer Toolkit</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/wash-screenshot.svg" alt="Wash ターミナルの画面" />
+            </Carousel.Item>
+          </Carousel>
           <p>
             VS Code for the Web上で使えるUNIX風シェル「Wash」を中心とした開発ツール群です。ブラウザー内のワークスペースでコマンドを実行でき、Wash GitによるGit操作や、Like-CによるC/C++プログラムのコンパイル・実行にも対応します。関連拡張機能をまとめて導入できるDeveloper Toolkitも提供しています。<br /><br />
             Wash: <Link href="https://github.com/kmmz532/wash" target="_blank" rel="noopener noreferrer" title="Wash">GitHub</Link><br />
