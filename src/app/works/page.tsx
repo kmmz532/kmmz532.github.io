@@ -103,6 +103,12 @@ export default function Works() {
             <Carousel.Item>
               <img className="d-block w-100" src="/upload/night-hotel-screenshot.svg" alt="Night Hotel のロビー" />
             </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/night-hotel-screenshot-2.svg" alt="Night Hotel 001室" />
+            </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/night-hotel-screenshot-3.svg" alt="Which Shoji" />
+            </Carousel.Item>
           </Carousel>
           <p>
             Metaroomをエンジンとして利用した、独立した3Dワールドプロジェクトです。Night HotelとWhich Shojiの世界を楽しめます。AIプレイヤーや独自のRoom・Pluginも開発しています。<br /><br />
