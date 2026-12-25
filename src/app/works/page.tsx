@@ -11,6 +11,32 @@ export default function Works() {
 
         <div className={styles.content}>
 
+          <h2>持ち物図鑑（Itempedia）</h2>
+          <Carousel className="w-100">
+            <Carousel.Item>
+              <img
+                className="d-block w-100"
+                src="/upload/itempedia-1.png"
+                alt="First slide"
+              />
+            </Carousel.Item>
+            <Carousel.Item>
+              <img
+                className="d-block w-100"
+                src="/upload/itempedia-2.png"
+                alt="Second slide"
+              />
+            </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/itempedia-screenshot-3.svg" alt="Itempedia 設定画面" />
+            </Carousel.Item>
+          </Carousel>
+          <p>
+            持ち物を写真と一緒に記録・整理できるWebアプリです。もともとは1dayインターンでBolt AIを使って開発し、現在はVercel＋Supabaseで運用しています。<br /><br />
+            写真をアップロードするとAIが名前・カテゴリ・説明を推定し、親子関係（デスクの中のパソコンなど）で持ち物同士の関連性を表現できます。共有・履歴・検索に加え、ログイン不要のゲスト利用（端末内保存・ローカルAI推定）やPWAのオフライン起動にも対応しています。<br /><br />
+            Website: <Link href="https://itempedia.kmmz.jp/" target="_blank" rel="noopener noreferrer" title="持ち物図鑑（Itempedia）">https://itempedia.kmmz.jp/</Link><br />
+          </p>
+
           <h2>Wash Developer Toolkit</h2>
           <Carousel className="w-100">
             <Carousel.Item>
@@ -88,6 +114,12 @@ export default function Works() {
             <Carousel.Item>
               <img className="d-block w-100" src="/upload/metaroom-screenshot.svg" alt="Metaroom lobby" />
             </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/metaroom-screenshot-2.svg" alt="Metaroom 庭園" />
+            </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/metaroom-screenshot-3.svg" alt="Metaroom ロビー" />
+            </Carousel.Item>
           </Carousel>
           <p>
             ブラウザー上で動作する3Dワールド構築ライブラリです。RoomやObjectを組み合わせて仮想空間を構築でき、プレイヤー・アバター・プラグイン・ワールド間ポータルなどを備えています。P2Pによるマルチプレイにも対応しています。<br /><br />
@@ -100,6 +132,12 @@ export default function Works() {
             <Carousel.Item>
               <img className="d-block w-100" src="/upload/kmmz-site-screenshot.svg" alt="Kmmz1127 ウェブサイトのトップページ" />
             </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/kmmz-site-screenshot-2.svg" alt="Works" />
+            </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/kmmz-site-screenshot-3.svg" alt="ブログ" />
+            </Carousel.Item>
           </Carousel>
           <p>
             Next.js + Vite + TypeScript + Bootstrap + Bunを用いて実装しています。<br />
@@ -111,6 +149,12 @@ export default function Works() {
           <Carousel className="w-100">
             <Carousel.Item>
               <img className="d-block w-100" src="/upload/phpmlearning-screenshot.svg" alt="PHPMLearning の train.php" />
+            </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/phpmlearning-screenshot-2.svg" alt="PHPMLearning" />
+            </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/phpmlearning-screenshot-3.svg" alt="PHPMLearning" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -125,6 +169,12 @@ export default function Works() {
           <Carousel className="w-100">
             <Carousel.Item>
               <img className="d-block w-100" src="/upload/pyssembler-screenshot.svg" alt="Pyssembler の実行画面" />
+            </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/pyssembler-screenshot-2.svg" alt="Pyssembler" />
+            </Carousel.Item>
+            <Carousel.Item>
+              <img className="d-block w-100" src="/upload/pyssembler-screenshot-3.svg" alt="Pyssembler" />
             </Carousel.Item>
           </Carousel>
           <p>
@@ -297,28 +347,6 @@ export default function Works() {
             Website: <Link href="https://excuse-by-pollen.vercel.app/" target="_blank" rel="noopener noreferrer" title="花粉症・限界突破エクスキューズジェネレーター">https://excuse-by-pollen.vercel.app/</Link>
           </p>
 
-          <h2>持ち物図鑑（Itempedia）</h2>
-          <Carousel className="w-100">
-            <Carousel.Item>
-              <img
-                className="d-block w-100"
-                src="/upload/itempedia-1.png"
-                alt="First slide"
-              />
-            </Carousel.Item>
-            <Carousel.Item>
-              <img
-                className="d-block w-100"
-                src="/upload/itempedia-2.png"
-                alt="Second slide"
-              />
-            </Carousel.Item>
-          </Carousel>
-          <p>
-            持ち物を写真と一緒に記録・整理できるWebアプリです。もともとは1dayインターンでBolt AIを使って開発し、現在はVercel＋Supabaseで運用しています。<br /><br />
-            写真をアップロードするとAIが名前・カテゴリ・説明を推定し、親子関係（デスクの中のパソコンなど）で持ち物同士の関連性を表現できます。共有・履歴・検索に加え、ログイン不要のゲスト利用（端末内保存・ローカルAI推定）やPWAのオフライン起動にも対応しています。<br /><br />
-            Website: <Link href="https://itempedia.kmmz.jp/" target="_blank" rel="noopener noreferrer" title="持ち物図鑑（Itempedia）">https://itempedia.kmmz.jp/</Link><br />
-          </p>
 
           <h2>Web Authenticator</h2>
           <Carousel className="w-100">
